@@ -1,4 +1,4 @@
-# 🎬 CineVerse
+# 🎬 CineVerse - https://agent-6a59e435d8be3798150d6955--movie12332.netlify.app/
 
 A production-style, cinematic movie discovery and booking web app built with **React 18 + Vite**. Netflix-and-BookMyShow-inspired dark UI, live movie data from the **OMDb API**, an interactive seat-selection booking flow, and a full checkout experience — no backend required.
 
